@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join - CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="members.html">Join</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h1 class="page-title">Join the CIS Club</h1>
+
+<form onsubmit="return validateJoinForm()">
+    <label>Name *</label>
+    <input id="joinName" type="text"><br>
+
+    <label>Email *</label>
+    <input id="joinEmail" type="email"><br>
+
+    <label>Year</label>
+    <select>
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+    </select><br>
+
+    <input type="submit" value="Join Now" class="btn">
+</form>
+
+<footer>
+    <p>CIS Club © 2025</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CIS Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h1 class="page-title">Contact Us</h1>
+
+<form onsubmit="return validateContact()">
+    <label>Name *</label>
+    <input id="cName" type="text">
+
+    <label>Email *</label>
+    <input id="cEmail" type="email">
+
+    <label>Message *</label>
+    <textarea id="cMsg"></textarea>
+
+    <input type="submit" value="Send" class="btn">
+</form>
+
+<footer>
+    <p>CIS Club © 2025</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - CIS Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="members.html">Join</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h1 class="page-title">Upcoming Events</h1>
+
+<input id="eventSearch" type="text" placeholder="Search events..." onkeyup="filterEvents()">
+
+<div class="event-list">
+    <div class="event-item">
+        <img src="wde.jpg" class="event-img" alt="Web Development">
+        <p>Web Development Workshop - Nov 15</p>
+    </div>
+    <div class="event-item">
+     <img src="boot.jpg" class="event-img" alt="AI Bootcamp">
+     <p>AI Bootcamp - Dec 10</p>   
+    </div>
+    <div class="event-item">
+    <img src="cyber.jpg" class="event-img" alt="Cybersecurity Talk">
+     <p>Cybersecurity Talk - Jan 8</p>   
+    </div>
+</div>
+
+<footer>
+    <p>CIS Club © 2025</p>
+</footer>
+</body>
+</html>

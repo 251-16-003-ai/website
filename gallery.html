@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h1 class="page-title">Gallery</h1>
+
+<div class="gallery">
+    <img src="a.jpg" onclick="openLightbox(this.src)">
+    <img src="b.jpg" onclick="openLightbox(this.src)">
+    <img src="pic1.jpg" onclick="openLightbox(this.src)">
+    <img src="c.jpg" onclick="openLightbox(this.src)">
+    <img src="d.jpg" onclick="openLightbox(this.src)">
+    <img src="pic3.jpg" onclick="openLightbox(this.src)">
+    <img src="e.jpg" onclick="openLightbox(this.src)">
+    <img src="f.jpg" onclick="openLightbox(this.src)">
+    <img src="g.jpg" onclick="openLightbox(this.src)">
+</div>
+
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
+<footer>
+    <p>CIS Club © 2025</p>
+</footer>
+</body>
+</html>
